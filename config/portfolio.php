@@ -18,7 +18,7 @@ return [
     'role' => 'Software engineer and web / SaaS developer',
 
     'hero' => [
-        'build' => 'I’m a software engineer, web and SaaS developer, and an influencer. I build websites, apps and business systems, and promote them on social media.',
+        'build' => 'I’m a Software Engineer, Web & SaaS Developer and Social Media Influencer. I build websites, software and scalable business solutions, and promote brands, apps and products to help them grow online.',
         'air' => 'I’m TechWithMani, an influencer and social media marketer. I promote websites, apps and services.',
     ],
 
