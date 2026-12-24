@@ -1,0 +1,37 @@
+{
+  "node_modules/@fontsource-variable/anybody/files/anybody-latin-ext-wdth-normal.woff2": {
+    "file": "assets/anybody-latin-ext-wdth-normal-BaQ5u-C4.woff2",
+    "src": "node_modules/@fontsource-variable/anybody/files/anybody-latin-ext-wdth-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/anybody/files/anybody-latin-wdth-normal.woff2": {
+    "file": "assets/anybody-latin-wdth-normal-CHqbGEEr.woff2",
+    "src": "node_modules/@fontsource-variable/anybody/files/anybody-latin-wdth-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/anybody/files/anybody-vietnamese-wdth-normal.woff2": {
+    "file": "assets/anybody-vietnamese-wdth-normal-9GtAklmW.woff2",
+    "src": "node_modules/@fontsource-variable/anybody/files/anybody-vietnamese-wdth-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/instrument-sans/files/instrument-sans-latin-ext-wght-normal.woff2": {
+    "file": "assets/instrument-sans-latin-ext-wght-normal-B5bTHO_g.woff2",
+    "src": "node_modules/@fontsource-variable/instrument-sans/files/instrument-sans-latin-ext-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/instrument-sans/files/instrument-sans-latin-wght-normal.woff2": {
+    "file": "assets/instrument-sans-latin-wght-normal-BbzFLZTg.woff2",
+    "src": "node_modules/@fontsource-variable/instrument-sans/files/instrument-sans-latin-wght-normal.woff2"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-Ca-TOkv1.css",
+    "src": "resources/css/app.css",
+    "isEntry": true,
+    "name": "app",
+    "names": [
+      "app.css"
+    ]
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-C9b4C0n4.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  }
+}
